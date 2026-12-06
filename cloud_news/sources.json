@@ -1,0 +1,14 @@
+[
+  {"name": "Emre Özpeynirci", "url": "https://emreozpeynirci.com/feed.xml"},
+  {"name": "Motor1 Türkiye", "url": "https://tr.motor1.com/rss/news/all/"},
+  {"name": "Otoajanda", "url": "https://www.otoajanda.com/feed/"},
+  {"name": "Motor1", "url": "https://www.motor1.com/rss/news/all/"},
+  {"name": "Carscoops", "url": "https://www.carscoops.com/feed/"},
+  {"name": "InsideEVs", "url": "https://insideevs.com/rss/news/"},
+  {"name": "Electrek", "url": "https://electrek.co/feed/"},
+  {"name": "CarNewsChina", "url": "https://carnewschina.com/feed/"},
+  {"name": "CNEVPost", "url": "https://cnevpost.com/feed/"},
+  {"name": "Electrive", "url": "https://www.electrive.com/feed/"},
+  {"name": "Charged EVs", "url": "https://chargedevs.com/feed/"},
+  {"name": "Reuters otomotiv", "url": "https://news.google.com/rss/search?q=site%3Areuters.com+%28automaker+OR+automotive+OR+cars+OR+vehicles+OR+EV%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"}
+]

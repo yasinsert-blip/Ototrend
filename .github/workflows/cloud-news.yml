@@ -1,0 +1,41 @@
+name: Bulut haber takibi
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cloud-news
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install feedparser==6.0.11 requests==2.32.4
+      - name: Haberleri tara
+        id: scan
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python cloud_news/run.py
+      - name: Gönderim kayıtlarını koru
+        run: |
+          if [ -f cloud_news/state.json ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add cloud_news/state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update news notification state'
+              git push
+            fi
+          fi
+      - name: Hataları bildir
+        if: steps.scan.outcome == 'failure'
+        run: exit 1

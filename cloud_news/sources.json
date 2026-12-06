@@ -1,6 +1,8 @@
 [
   {"name": "Emre Özpeynirci", "url": "https://emreozpeynirci.com/feed.xml"},
   {"name": "Motor1 Türkiye", "url": "https://tr.motor1.com/rss/news/all/"},
+  {"name": "Otohaber", "url": "https://www.otohaber.com.tr/rss/haberler.xml"},
+  {"name": "CNN Türk Otomobil", "url": "https://www.cnnturk.com/feed/rss/otomobil/news"},
   {"name": "Otoajanda", "url": "https://www.otoajanda.com/feed/"},
   {"name": "Motor1", "url": "https://www.motor1.com/rss/news/all/"},
   {"name": "Carscoops", "url": "https://www.carscoops.com/feed/"},
@@ -9,6 +11,15 @@
   {"name": "CarNewsChina", "url": "https://carnewschina.com/feed/"},
   {"name": "CNEVPost", "url": "https://cnevpost.com/feed/"},
   {"name": "Electrive", "url": "https://www.electrive.com/feed/"},
+  {"name": "Autocar", "url": "https://www.autocar.co.uk/rss"},
+  {"name": "Autoevolution", "url": "https://www.autoevolution.com/rss/backend.xml"},
+  {"name": "Motor Authority", "url": "https://feeds.feedburner.com/MotorAuthority2"},
+  {"name": "CleanTechnica", "url": "https://cleantechnica.com/feed/"},
+  {"name": "Automotive News", "url": "https://feeds.feedburner.com/autonews/BreakingNews"},
+  {"name": "DriveSpark", "url": "https://www.drivespark.com/rss/feeds/drivespark-fb.xml"},
+  {"name": "Just Auto", "url": "https://www.just-auto.com/feed/"},
+  {"name": "Automotive World", "url": "https://www.automotiveworld.com/feed/"},
+  {"name": "WardsAuto", "url": "https://www.wardsauto.com/feeds/news/"},
   {"name": "Charged EVs", "url": "https://chargedevs.com/feed/"},
   {"name": "Reuters otomotiv", "url": "https://news.google.com/rss/search?q=site%3Areuters.com+%28automaker+OR+automotive+OR+cars+OR+vehicles+OR+EV%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"}
 ]

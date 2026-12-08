@@ -20,6 +20,5 @@
   {"name": "Just Auto", "url": "https://www.just-auto.com/feed/"},
   {"name": "Automotive World", "url": "https://www.automotiveworld.com/feed/"},
   {"name": "WardsAuto", "url": "https://www.wardsauto.com/feeds/news/"},
-  {"name": "Charged EVs", "url": "https://chargedevs.com/feed/"},
-  {"name": "Reuters otomotiv", "url": "https://news.google.com/rss/search?q=site%3Areuters.com+%28automaker+OR+automotive+OR+cars+OR+vehicles+OR+EV%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"}
+  {"name": "Charged EVs", "url": "https://chargedevs.com/feed/"}
 ]
